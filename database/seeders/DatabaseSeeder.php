@@ -14,6 +14,10 @@ class DatabaseSeeder extends Seeder
         $this->call([
             ProductSeeder::class,
             MahasiswaSeeder::class,
+            MajorSeeder::class,
+            SubjectSeeder::class,
+            StudentSeeder::class,
+            ScheduleSeeder::class,
         ]);
     }
 }
